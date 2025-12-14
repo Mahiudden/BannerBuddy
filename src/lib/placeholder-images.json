@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "banner-background-1",
+      "description": "A political campaign style banner with a circular cutout for a user's image.",
+      "imageUrl": "https://storage.googleapis.com/res_studio/forms/979601552/1766359546/f4e66164-ce5a-4712-a1f4-3d607e153b47.png",
+      "imageHint": "political banner"
+    },
+    {
+      "id": "banner-background-2",
+      "description": "A green political banner with a circular cutout for a user's image.",
+      "imageUrl": "/img2.png",
+      "imageHint": "green banner"
+    }
+  ]
+}
